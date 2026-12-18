@@ -1,0 +1,5 @@
+io/winstonsal/flink/DeadLetter.class
+io/winstonsal/flink/DeadLetterSideOutputJob$DeadLetterRouter.class
+io/winstonsal/flink/DeadLetterSideOutputJob.class
+io/winstonsal/flink/EventParser$Event.class
+io/winstonsal/flink/EventParser.class
